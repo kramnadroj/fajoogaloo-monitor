@@ -1,7 +1,7 @@
 {
   "player": "fajoogaloo",
   "floor_target": 1500.0,
-  "last_updated": "2026-12-21T09:50:39.405970",
+  "last_updated": "2026-12-22T07:59:52.562135",
   "data_points": [
     {
       "timestamp": "2025-12-15T23:57:44Z",
@@ -92050,6 +92050,11 @@
     },
     {
       "timestamp": "2026-12-21T09:50:39.405970",
+      "live_height": null,
+      "is_playing": false
+    },
+    {
+      "timestamp": "2026-12-22T07:59:52.562135",
       "live_height": null,
       "is_playing": false
     }
